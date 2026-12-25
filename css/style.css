@@ -139,7 +139,7 @@ footer {
             rgba(15, 23, 42, 0.90),
             rgba(15, 23, 42, 0.65)
         ),
-        url("../images/hero.jpg") center / cover no-repeat;
+        url("../images/hero.png") center / cover no-repeat;
 }
 
 /* Gemensamma sektioner */
@@ -322,5 +322,61 @@ footer {
 
     .service-info {
         padding: 25px;
+    }
+}
+
+
+/* Personal */
+.team {
+    background-color: var(--light);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.team-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.team-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.team-info {
+    padding: 25px;
+}
+
+.team-info h3 {
+    color: var(--dark);
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.team-role {
+    color: var(--primary);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Responsiv personalpresentation */
+@media (max-width: 900px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .team-grid {
+        grid-template-columns: 1fr;
     }
 }
