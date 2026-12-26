@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakta Nordvik IT för datorservice, IT-support och nätverkslösningar.">
+    <title>Nordvik IT - Kontakt</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Nordvik IT">
+            </a>
+
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul>
+                    <li><a href="index.html">Startsida</a></li>
+                    <li><a href="services.html">Tjänster</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="news.html">Nyheter</a></li>
+                    <li><a href="contact.html" aria-current="page">Kontakt</a></li>
+                    <li><a href="ai.html">AI-användning</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sidintroduktion -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Kontakta oss</h1>
+                <p>Vi hjälper dig att hitta rätt IT-lösning.</p>
+            </div>
+        </section>
+
+        <!-- Kontaktinformation och formulär -->
+        <section class="contact-section section-padding">
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+                    <h2>Kontaktinformation</h2>
+
+                    <p>
+                        Har du frågor om våra tjänster eller vill du
+                        begära en offert? Kontakta oss genom formuläret.
+                    </p>
+
+                    <h3>E-post</h3>
+                    <p>kontakt@nordvik-it.example</p>
+
+                    <h3>Ort</h3>
+                    <p>Eskilstuna, Sverige</p>
+
+                    <h3>Öppettider</h3>
+                    <p>Måndag–fredag: 08.00–17.00</p>
+                    <p>Lördag–söndag: Stängt</p>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Skicka en förfrågan</h2>
+
+                    <form action="#" method="post">
+
+                        <div class="form-group">
+                            <label for="name">Namn *</label>
+                            <input type="text" id="name"
+                                   name="name" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-postadress *</label>
+                            <input type="email" id="email"
+                                   name="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefonnummer</label>
+                            <input type="tel" id="phone"
+                                   name="phone" autocomplete="tel">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Välj tjänst *</label>
+
+                            <select id="service" name="service" required>
+                                <option value="">Välj en tjänst</option>
+                                <option value="computer-service">Datorservice</option>
+                                <option value="it-support">IT-support</option>
+                                <option value="network">Nätverkslösningar</option>
+                                <option value="other">Övrigt</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Meddelande *</label>
+
+                            <textarea id="message" name="message"
+                                      rows="6" required></textarea>
+                        </div>
+
+                        <p class="form-note">
+                            * Obligatoriska fält.
+                            Formuläret är endast en demonstration
+                            och skickar inga meddelanden.
+                        </p>
+
+                        <button type="button" class="button">
+                            Skicka förfrågan
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Nordvik IT. Alla rättigheter förbehållna.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
